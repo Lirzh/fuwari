@@ -57,7 +57,7 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "Lirzh",
 	bio: "朝闻道，夕死可矣！", // A short bio or description to display on the profile section
-	emails: ["lirzh1024@163.com", "lirzh@smart-teach.cn"], // Email addresses to display on the profile section
+	emails: ["lirzh1024@163.com", "lirzh@smart-teach.cn", "lirzh@voicehub.cn", "lirzh@lirzh.top"], // Email addresses to display on the profile section
 	links: [
 		{
 			name: "GitHub",
