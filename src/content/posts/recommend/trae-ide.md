@@ -1,10 +1,16 @@
 ---
 title: 从 VSCode 到 Trae：我的 IDE 迁移笔记
 published: 2026-06-09
-description: "从 Windows 到 Ubuntu 再到 Debian 13，记录我在不同系统下与 Trae IDE 的几段缘分"
-tags: [tools,ide,trae,vscode]
+description: 从 Windows 到 Ubuntu 再到 Debian 13，记录我在不同系统下与 Trae IDE 的几段缘分
+image: ''
+tags:
+  - tools
+  - ide
+  - trae
+  - vscode
 category: recommend
-draft: false
+draft: true
+lang: ''
 ---
 
 ## 第一次接触：Windows 上的 Trae
