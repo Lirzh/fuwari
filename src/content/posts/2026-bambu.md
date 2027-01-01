@@ -1,7 +1,7 @@
 ---
 title: 2026-我与拓竹
-published: 2026-12-27
-description: ''
+published: 2027-12-01
+description: 记录 2026 年与拓竹 3D 打印机相伴的日常
 image: ''
 tags:
   - 拓竹
