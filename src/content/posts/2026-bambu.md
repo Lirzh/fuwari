@@ -7,7 +7,7 @@ tags:
   - 拓竹
   - 3D打印
 category: 3D打印
-draft: true
+draft: false
 lang: ''
 ---
 # 2026-我与拓竹
